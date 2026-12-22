@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>csv-safe: open a CSV in Excel without losing the zeros</title>
+  <meta name="description" content="Excel turns 00501 into 501 and part 3-4 into the fourth of March. See what it would do to your CSV, and get a file it leaves alone. Nothing is uploaded.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d3557'/><text x='16' y='22' text-anchor='middle' font-family='monospace' font-size='16' font-weight='700' fill='%23ffd166'>007</text></svg>">
+  <link rel="stylesheet" href="site/style.css">
+</head>
+<body>
+  <header>
+    <h1>Excel turns <s>00501</s> into <em>501</em>.</h1>
+    <p>And part <code>3-4</code> into the fourth of March. Drop your CSV here to see what Excel would do to it, and get a file that it leaves alone. The file stays on your device.</p>
+  </header>
+  <main>
+    <label id="drop" for="file"><b>Choose a CSV</b><span>or drop it anywhere on this page</span></label>
+    <input id="file" type="file" accept=".csv,.tsv,.txt,text/csv">
+    <p class="or">No file at hand? <button id="try" type="button">Use an example</button></p>
+    <section id="result" hidden>
+      <div class="top">
+        <div><h2 id="name"></h2><p id="sum"></p></div>
+        <a id="save" class="save">Save as Excel file</a>
+      </div>
+      <ul id="list"></ul>
+      <div class="scroll"><table id="table"></table></div>
+      <p id="more"></p>
+    </section>
+  </main>
+  <footer><a href="https://github.com/waji200/csv-safe">How it works, and a version for the terminal</a></footer>
+  <script type="module" src="site/app.js"></script>
+</body>
+</html>

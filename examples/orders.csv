@@ -1,0 +1,4 @@
+order,postcode,part,barcode,phone,customer,note,price
+1001,01067,3-4,4006381333931,+4915112345678,Zoë Müller,"ring twice, please",12.50
+1002,00501,MAR1,12345678901234567,+923001234567,Ayşe Kaya,"=HYPERLINK(""http://example.com"",""Click"")",7
+1003,10115,2E5,8901234567894,+447911123456,Łukasz Nowak,,1200.99

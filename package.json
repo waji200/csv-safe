@@ -1,0 +1,45 @@
+{
+  "name": "csv-safe",
+  "version": "0.1.0",
+  "description": "Open a CSV in Excel without losing the zeros. Shows what Excel would change, and makes a file it leaves alone.",
+  "type": "module",
+  "bin": {
+    "csv-safe": "src/cli.js"
+  },
+  "exports": {
+    ".": "./src/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "keywords": [
+    "csv",
+    "excel",
+    "xlsx",
+    "leading-zeros",
+    "scientific-notation",
+    "cli"
+  ],
+  "author": "Wajahat Baig (https://github.com/waji200)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waji200/csv-safe.git"
+  },
+  "bugs": "https://github.com/waji200/csv-safe/issues",
+  "homepage": "https://github.com/waji200/csv-safe#readme",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.9.0"
+  }
+}
