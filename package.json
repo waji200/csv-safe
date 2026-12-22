@@ -37,7 +37,7 @@
     "url": "git+https://github.com/waji200/csv-safe.git"
   },
   "bugs": "https://github.com/waji200/csv-safe/issues",
-  "homepage": "https://github.com/waji200/csv-safe#readme",
+  "homepage": "https://waji200.github.io/csv-safe/",
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.9.0"
